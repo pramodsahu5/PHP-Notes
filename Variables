@@ -1,0 +1,8 @@
+PHP- Hypertext Pre Processor (.php)
+PHP- PHP is widely used for open source server side scripting language. Invented by Rasmus Laddow in 1994.
+- PHP can generatic dynamic page , It can create ,open,read ,write,delete files on the server.Collect from data.Also modify the database with add, delete in our database.
+- All statements ending should be ";".
+-All variables are Case Sensitive, But keywords, Classes functions are not case sensitive.
+
+
+
